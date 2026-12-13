@@ -1,0 +1,21 @@
+{
+  "name": "sherry-writing-marketplace",
+  "owner": {
+    "name": "Sherry Young (示禾一)"
+  },
+  "metadata": {
+    "description": "Personal Chinese writing style Agent Skill (write-like-sherryyy) by Sherry Young (示禾一) and forkable template for building personal writing skills.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "write-like-sherryyy",
+      "source": "./",
+      "description": "Multi-mode, multi-genre Chinese writing skill (Essays, Humanities/Philosophy Papers, Cross-Time Letters & Conceptual Commentary) with Anti-AI guardrails.",
+      "version": "1.0.0",
+      "skills": [
+        "./skills/write-like-sherryyy"
+      ]
+    }
+  ]
+}

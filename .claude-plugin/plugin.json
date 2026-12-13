@@ -1,0 +1,21 @@
+{
+  "name": "write-like-sherryyy",
+  "version": "1.0.0",
+  "description": "Write, rewrite, de-AI, and critique Chinese prose in the signature voice of Sherry Young (示禾一) — combining structured philosophical clarity with restrained, warm literary sensibility.",
+  "author": {
+    "name": "Sherry Young (示禾一)",
+    "url": "https://github.com/sherryyoung070501"
+  },
+  "repository": "https://github.com/sherryyoung070501/Writing-Skills_v1_Sherry-Young",
+  "license": "MIT",
+  "keywords": [
+    "agent-skills",
+    "writing-style",
+    "chinese-writing",
+    "de-ai",
+    "essay",
+    "philosophy",
+    "write-like-sherryyy"
+  ],
+  "skills": "./skills/"
+}
