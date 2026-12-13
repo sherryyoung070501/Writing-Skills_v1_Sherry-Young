@@ -63,12 +63,6 @@ python skills/write-like-sherryyy/scripts/style_lint.py path/to/draft.md
 
 ---
 
-## Forking for Your Own Voice
-
-Want to open-source a writing skill for your own voice? Fork this repository and follow the 5-step distillation guide in [METHODOLOGY.md](./METHODOLOGY.md) (corpus curation → voice DNA extraction → genre routing → negative constraints → privacy scrubbing).
-
----
-
 ## License
 
-MIT License — see [LICENSE](./LICENSE). Feel free to use, adapt, or fork this framework to build your own writing skill.
+MIT License — see [LICENSE](./LICENSE).

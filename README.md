@@ -84,7 +84,6 @@ python skills/write-like-sherryyy/scripts/style_lint.py path/to/your-draft.md
 Writing-Skills_v1_Sherry-Young/
 ├── README.md                                  # 中文说明文档
 ├── README_EN.md                               # English documentation
-├── METHODOLOGY.md                             # 可复用方法论：如何 Fork 打造你自己的写作 Skill
 ├── LICENSE                                    # MIT 开源协议
 ├── .claude-plugin/
 │   ├── plugin.json                            # 插件元数据（兼容 Claude Code / Antigravity）
@@ -110,16 +109,6 @@ Writing-Skills_v1_Sherry-Young/
 
 ---
 
-## 如何基于本仓库打造你自己的写作 Skill？
-
-如果你想把自己的随笔、博客、论文或日常笔记也整理成一套个人写作 Skill，欢迎直接 Fork 本仓库复用这套结构：
-
-1. 点击右上角 **Fork** 本仓库；
-2. 阅读 [METHODOLOGY.md](./METHODOLOGY.md)，按五步流程整理你的代表作、提炼风格基因（Voice DNA）、划分文体分轨并设定反 AI 味红线；
-3. 将 `skills/write-like-sherryyy/` 替换为你自己的 Skill 目录与 `references/` 内容，更新配置后推送到你的仓库即可使用。
-
----
-
 ## 开源协议（License）
 
-本项目采用 [MIT License](./LICENSE) 开源。欢迎试用、引用，也欢迎基于本框架构建属于你自己的个人写作 Skill。
+本项目采用 [MIT License](./LICENSE) 开源。
