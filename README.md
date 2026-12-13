@@ -4,9 +4,9 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
 [![Language: zh-CN](https://img.shields.io/badge/Language-zh--CN-red.svg)](#)
 
-> **「结构化思辨骨骼 × 质朴温润的人文血肉」**
+> 「**结构化思辨骨骼 × 质朴温润的人文血肉**」
 >
-> 一套提炼自 **Sherry Young（示禾一）** 多年真实写作语料的开源 Agent Skill，同时也是一个**可供任意写作者 Fork 复刻的「个人写作风格 Skill」开源范式**。
+> 这是我（**Sherry Young / 示禾一**）基于自己多年真实写作沉淀下来的开源 Agent Skill；同时也整理成了一份可复用的个人风格框架，欢迎你 Fork 用来蒸馏属于自己的写作 Skill。
 
 [English Version (README_EN.md)](./README_EN.md) · [如何 Fork 打造你自己的写作 Skill (METHODOLOGY.md)](./METHODOLOGY.md)
 
@@ -16,7 +16,7 @@
 
 通用大模型写作往往陷入两种极端：要么堆砌华丽空洞的辞藻与鸡汤（「文胜质则史」），要么滑向机械排比、和稀泥与塑料黑话（「总而言之」「相辅相成」「底层逻辑」）。
 
-**Write Like Sherryyy** (`write-like-sherryyy`) 遵循 [Agent Skills 开放标准](https://agentskills.io/) 与 **渐进式披露（Progressive Disclosure）** 架构，从横跨随笔、文化散文、跨时空书信与哲学课程论文的真实作品中，系统提炼出可复现的写作基因、文体分轨规则、反 AI 味红线与句法自检工具。
+**Write Like Sherryyy** (`write-like-sherryyy`) 是我遵循 [Agent Skills 开放标准](https://agentskills.io/) 与 **渐进式披露（Progressive Disclosure）** 架构搭建的个人写作 Skill。我从自己写过的随笔、文化散文、跨时空书信与哲学课程论文里，系统梳理出可复现的写作基因、文体分轨规则、反 AI 味红线与句法自检工具，用于日常起草、润色与审稿。
 
 ### 风格底色速览
 
@@ -98,7 +98,7 @@ Writing-Skills_v1_Sherry-Young/
         │   ├── genre-academic.md              # 分轨 B：人文社科与哲学学术论文
         │   ├── genre-letter-commentary.md     # 分轨 C：跨时空书信与思辨短评
         │   ├── anti-ai-checklist.md           # 去 AI 味黑名单与交付前五问红线
-        │   └── style-examples.md              # 严格脱敏后的技法拆解与 Before→After 改写对照
+        │   └── style-examples.md              # 精选技法拆解与 Before→After 改写对照
         ├── assets/
         │   └── templates/
         │       ├── essay-outline.md           # 随笔/散文起稿骨架模板
@@ -112,15 +112,14 @@ Writing-Skills_v1_Sherry-Young/
 
 ## 如何 Fork 打造属于你的个人写作 Skill？
 
-本仓库不仅是一套可直接使用的写作 Skill，更是一份完整的**「个人风格蒸馏模板」**。如果你也想把自己的随笔、博客、论文或日记沉淀为可复用的 AI 写作 Skill：
+在整理这套写作 Skill 的过程中，我也顺手把背后的提炼框架沉淀成了一份「**个人风格蒸馏模板**」。如果你想把自己的随笔、博客、论文或日记变成一套顺手的 AI 写作 Skill，可以直接照着这个骨架动手：
 
 1. 点击右上角 **Fork** 本仓库；
-2. 完整阅读 [METHODOLOGY.md](./METHODOLOGY.md)，按五步法整理你的代表性语料、提炼风格不变量（Voice DNA）、划分文体分轨、建立负向红线；
-3. 替换 `skills/write-like-sherryyy/` 为你自己的 Skill 目录与 `references/` 内容，并务必完成隐私脱敏审计。
+2. 参考我整理的 [METHODOLOGY.md](./METHODOLOGY.md)，按五步法筛选你的代表作、提炼风格不变量（Voice DNA）、划分文体分轨并设定负向红线；
+3. 将 `skills/write-like-sherryyy/` 替换为你自己的 Skill 目录与 `references/` 内容，推送到你的仓库即可使用。
 
 ---
 
-## 隐私与版权声明
+## 开源协议（License）
 
-- 本开源仓库中的所有范例与拆解均已严格剔除个人学号、真实院校班级、具体地理门牌与亲友姓名等隐私信息，仅保留公开笔名 **Sherry Young（示禾一）** 与纯方法论/技法级示范。
-- 本项目采用 [MIT License](./LICENSE) 开源；欢迎引用、改造或基于本框架构建属于你自己的写作 Skill。
+本项目采用 [MIT License](./LICENSE) 开源。欢迎试用、引用，也欢迎直接 Fork 本框架构建属于你自己的个人写作 Skill。
