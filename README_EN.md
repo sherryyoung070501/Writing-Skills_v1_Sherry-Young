@@ -6,9 +6,9 @@
 
 > **Structured philosophical clarity wrapped in plain, warm, restrained literary prose.**
 >
-> My personal Chinese writing [Agent Skill](https://agentskills.io/) (**Sherry Young / 示禾一**) — also packaged as a forkable blueprint if you want to distill your own writing voice into a portable, progressive-disclosure AI skill.
+> An open-source Chinese writing [Agent Skill](https://agentskills.io/) built from the personal writing style of **Sherry Young (示禾一)**.
 
-[中文文档 (README.md)](./README.md) · [Fork & Build Your Own Writing Skill (METHODOLOGY.md)](./METHODOLOGY.md)
+[中文文档](./README.md)
 
 ---
 
@@ -16,7 +16,7 @@
 
 Out-of-the-box LLMs tend to write Chinese prose in two caricatures: florid, over-elevated melodrama, or sterile corporate/AI templates ("总而言之", "相辅相成", "底层逻辑").
 
-I built **Write Like Sherryyy** (`write-like-sherryyy`) by distilling patterns from my own essays, cultural prose, cross-time epistolary pieces, and humanities/philosophy papers:
+**Write Like Sherryyy** (`write-like-sherryyy`) distills recurring patterns across essays, cultural prose, cross-time epistolary pieces, and humanities/philosophy papers into a structured, progressive-disclosure skill:
 
 - **Plainness Carrying Depth**: Rejects ornate filler; earns resonance through concrete sensory details and light classical cadence.
 - **Dialectical Spine**: Dissects concepts before debating, poses crisp diagnostic questions, and refuses lazy fence-sitting compromises.
