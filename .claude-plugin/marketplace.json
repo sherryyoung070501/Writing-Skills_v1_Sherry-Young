@@ -4,15 +4,15 @@
     "name": "Sherry Young (示禾一)"
   },
   "metadata": {
-    "description": "Personal Chinese writing style Agent Skill (write-like-sherryyy) by Sherry Young (示禾一).",
-    "version": "1.0.0"
+    "description": "Full-spectrum Chinese humanities & social science writing Agent Skill (write-like-sherryyy v2.0) by Sherry Young (示禾一).",
+    "version": "2.0.0"
   },
   "plugins": [
     {
       "name": "write-like-sherryyy",
       "source": "./",
-      "description": "Multi-mode, multi-genre Chinese writing skill (Essays, Humanities/Philosophy Papers, Cross-Time Letters & Conceptual Commentary) with Anti-AI guardrails.",
-      "version": "1.0.0",
+      "description": "4-mode, 5-track Chinese humanities & social science writing skill (Humanities Papers & Book Reports, Social Science Empirical & Research Proposals, Commentary & Cross-Time Letters, Personal Essays, and Personal Thought Notes) with Anti-AI guardrails and track-aware linter.",
+      "version": "2.0.0",
       "skills": [
         "./skills/write-like-sherryyy"
       ]

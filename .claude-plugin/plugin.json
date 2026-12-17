@@ -1,7 +1,7 @@
 {
   "name": "write-like-sherryyy",
-  "version": "1.0.0",
-  "description": "Write, rewrite, de-AI, and critique Chinese prose in the signature voice of Sherry Young (示禾一) — combining structured philosophical clarity with restrained, warm literary sensibility.",
+  "version": "2.0.0",
+  "description": "Full-spectrum Chinese humanities & social science writing, rewriting, co-editing, de-AI, and critique skill in the signature voice of Sherry Young (示禾一) — covering humanities papers, close-reading book reports, social science research proposals, public commentary, cross-time letters, personal essays, and thought notes.",
   "author": {
     "name": "Sherry Young (示禾一)",
     "url": "https://github.com/sherryyoung070501"
@@ -12,9 +12,13 @@
     "agent-skills",
     "writing-style",
     "chinese-writing",
+    "humanities",
+    "social-science",
+    "research-proposal",
     "de-ai",
     "essay",
     "philosophy",
+    "personal-notes",
     "write-like-sherryyy"
   ],
   "skills": "./skills/"
